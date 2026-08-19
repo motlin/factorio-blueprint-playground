@@ -135,6 +135,9 @@ importers:
       eslint-plugin-storybook:
         specifier: ^11.1.0
         version: 11.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@7.1.2)
+      fake-indexeddb:
+        specifier: ^6.2.5
+        version: 6.2.9
       fallow:
         specifier: ^3.49.0
         version: 3.49.0
@@ -3036,6 +3039,10 @@ packages:
   esutils@2.0.3:
     resolution: {integrity: sha512-kVscqXk4OCp68SZ0dkgEKVi6/8ij300KBWTJq32P/dYeWTSwK41WyTxalN1eRmA5Z9UU/LX9D7FWSmV9SAYx6g==}
     engines: {node: '>=0.10.0'}
+
+  fake-indexeddb@6.2.9:
+    resolution: {integrity: sha512-riYRHgdGy2MzV5yqahreP5RmPUFNSQqQvJo1NfJri+p3OjBE9x1wF4xx1Ibvr47AZEjHOsBUVSLl5ihaGkmEWg==}
+    engines: {node: '>=18'}
 
   fallow@3.49.0:
     resolution: {integrity: sha512-LJ0tmJPo/FGXbqcy2cGeWo00P/JZuXDPl6sqTrhXsau6lMluMyLLKgXScLR0KWlXIsWq3YKZqlUSu6xEWQnp4w==}
@@ -6606,6 +6613,8 @@ snapshots:
       '@types/estree': 1.0.11
 
   esutils@2.0.3: {}
+
+  fake-indexeddb@6.2.9: {}
 
   fallow@3.49.0:
     dependencies:
