@@ -77,6 +77,7 @@
 		"@vitest/coverage-v8": "^5.1.2",
 		"eslint": "^10.16.0",
 		"eslint-plugin-storybook": "^11.0.2",
+		"fake-indexeddb": "^6.2.5",
 		"fallow": "^3.49.0",
 		"happy-dom": "^21.0.4",
 		"markdownlint-cli2": "^0.24.2",
